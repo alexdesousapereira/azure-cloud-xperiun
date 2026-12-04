@@ -1,0 +1,6 @@
+azure-storage-file-datalake
+deltalake
+duckdb
+pandas
+pyarrow
+python-dotenv
